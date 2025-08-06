@@ -2,7 +2,7 @@
 
 This project demonstrates a basic RFID card reader system using an Arduino Uno, MFRC522 RFID module, and a 16x2 LCD display. The system reads the UID of RFID cards or tags and displays it on the LCD screen.
 
-## Components
+## Components 
 - Arduino Uno  
 - MFRC522 RFID Reader Module  
 - 16x2 LCD Display (without I2C)  
